@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!----------------- TAB ----------------->
+    
+    <title>VSS - Downloads</title>
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+
+    <!-----------------  META ----------------->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-----------------  IMPORTS ----------------->
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Icons+Round" rel="stylesheet">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+
+    <!-----------------  LINKS ----------------->
+
+    <link rel="stylesheet" href="./style.css">
+
+    <!-----------------  SCRIPTS ----------------->
+
+    <script type="module" src="./scripts/app.js"></script>
+</head>
+<body>
+    <nav>
+        <label for="searchbar" class="searchbar">
+            <input type="search" name="search" id="searchbar" placeholder="Search a topic..">
+        </label>
+        <ul class="toggles">
+            <li class="view">
+                <label>
+                    <input type="radio" name="view" id="view-gallery" checked>
+                    <i class="icon material-icons-round">grid_view</i>
+                </label>
+                <label>
+                    <input type="radio" name="view" id="view-list">
+                    <i class="icon material-icons-round">view_list</i>
+                </label>
+            </li>
+        </ul>
+    </nav>
+    <ul class="list" id="datalist"></ul>
+</body>
+</html>
